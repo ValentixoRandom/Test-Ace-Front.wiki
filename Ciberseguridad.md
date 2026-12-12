@@ -2,10 +2,6 @@
 
 - ## [Video de ciberseguridad](https://drive.google.com/file/d/1P-sVq3tNT2pszXjsbXSQy82s9LRAs0YJ/view?usp=sharing)
 
-- ### Aspectos de ciberseguridad a considerar
->* Debido a fallos en graddle con dependencias para la implementación de un .env, la ip ha sido hardcodeada hasta encontrar una solución alternativa y más segura.
->* Durante la fase de desarrollo de la aplicación, la base de datos permitirá  todos los host (ALLOWED_HOSTS = ['*']). Dicha configuración sera modificada durante el deploy de la base de datos.
-
 - ## Riesgos y vulnerabilidades trabajadas en el sprint 2:
 | Riesgo / Vulnerabilidad Identificada | Categoría OWASP | Medida de Mitigación / Política Implementada | Frecuencia de Monitoreo / Auditoría | Responsable asignado |
 | :--- | :--- | :--- | :--- | :--- |
