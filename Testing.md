@@ -53,7 +53,7 @@ Para poder compilar y ejecutar correctamente las pruebas unitarias locales (JVM)
 
 ## Resultados y Reportes de Ejecución
 - Pruebas de Caja Negra (Postman):
-[Colección de Postman](https://github.com/2do-anos-Cohorte-2025/simulador-examenes/tree/main/tests/api)
+[Colección de Postman](https://github.com/ValentixoRandom/Test-Ace-Back/tree/develop/tests/api)
 Evidencia de la colección creada. <br/>
 <img width="auto" height="500" alt="image" src="https://github.com/user-attachments/assets/feeb9b22-8b81-4506-89fc-821eae5afc0c" />
 
