@@ -22,6 +22,7 @@
   - [Retrospective](Retrospective)
 - _[Testing](Testing)_
 - _[Ciberseguridad](Ciberseguridad)_
+  - [Política de registros, monitoreo y auditoría](Política de registros, monitoreo y auditoría)
 - _[Bitácora](Bitácora)_
 - _[Documentación](Documentación)_
 
