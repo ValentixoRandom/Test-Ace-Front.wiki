@@ -41,10 +41,10 @@ Las modificaciones que un usuario hace sobre su propio contenido (por ejemplo, e
 
 | Actividad | Frecuencia | Responsable |
 |---|---|---|
-| Revisión de eventos WARNING (fallos de login, accesos denegados, cambios de rol) | Semanal | [Lara, Pablo y Cristian responsables de seguridad del backend] |
-| Revisión de acciones administrativas (`cambio_rol`, `eliminar_*`, `cambio_estado_cuenta`) comparándolas con lo que el equipo sabe que se hizo | Quincenal | [Leandro y Luciano] |
-| Auditoría general: estado del archivo, rotación, que no aparezcan datos prohibidos | Mensual | [Lucía] |
-| Revisión extraordinaria | Ante cualquier sospecha de acceso indebido o antes de una entrega/presentación | [Pablo] |
+| Revisión de eventos WARNING (fallos de login, accesos denegados, cambios de rol) | Semanal | Lara, Pablo y Cristian responsables de seguridad del backend |
+| Revisión de acciones administrativas (`cambio_rol`, `eliminar_*`, `cambio_estado_cuenta`) comparándolas con lo que el equipo sabe que se hizo | Quincenal | Leandro y Luciano |
+| Auditoría general: estado del archivo, rotación, que no aparezcan datos prohibidos | Mensual | Lucía |
+| Revisión extraordinaria | Ante cualquier sospecha de acceso indebido o antes de una entrega/presentación | Pablo |
 
 Indicadores que ameritan investigar:
 
