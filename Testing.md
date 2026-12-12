@@ -4,7 +4,7 @@ Punto de entrada a la documentación de calidad y aseguramiento del software par
 
 ## Documentación del Proyecto y Trazabilidad
 
-*  **[Plantilla de Test Cases](https://docs.google.com/spreadsheets/d/1H28F6mse43veETeqWimiep322Pli-zCs/edit?usp=sharing&ouid=109040756806699165924&rtpof=true&sd=true)**
+*  **[Plantilla de Test Cases](https://docs.google.com/spreadsheets/d/1tfuZI8POUWHQ0n45ICqw8kte-E-lZe5O/edit?usp=sharing&ouid=102085729744384585089&rtpof=true&sd=true)**
 *  **[Plan de Pruebas](https://docs.google.com/document/d/1UAT1iOgd_5LhJMBZs6BhO98DqV8Enbn2/edit?usp=sharing&ouid=109040756806699165924&rtpof=true&sd=true)**
 *  **[Tablero Kanban - Sprint 2](https://github.com/orgs/2do-anos-Cohorte-2025/projects/9)**
 *  **[Issues de Accesibilidad en GitHub](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/issues?q=is%3Aissue+label%3Aaccesibilidad)**
