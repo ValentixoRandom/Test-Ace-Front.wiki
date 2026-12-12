@@ -9,7 +9,7 @@ Punto de entrada a la documentación de calidad y aseguramiento del software par
 *  **[Tablero Kanban - Sprint 2](https://github.com/orgs/2do-anos-Cohorte-2025/projects/9)**
 *  **[Issues de Accesibilidad en GitHub](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/issues?q=is%3Aissue+label%3Aaccesibilidad)**
 *  **[Issues de Pruebas unitarias en GitHub](https://github.com/2do-anos-Cohorte-2025/TestAce-movil/issues?q=is%3Aissue+label%3AUNIT)**
-*  **[Informe de Accesibilidad](https://docs.google.com/document/d/16QVy2OiHFlbMHvnF1PpGXMPl_SyiEAeNRL49YjOlUxU/edit?tab=t.0#heading=h.ogtd2w9d24dz)**
+*  **[Informe de Accesibilidad](https://docs.google.com/document/d/13kAz006q7W8zI8F0QUiMXdk89GNkDa4bVvRJpl-uT5Y/edit?usp=sharing)**
 
 ## Estrategia de Automatización (Pirámide de Testing)
 
