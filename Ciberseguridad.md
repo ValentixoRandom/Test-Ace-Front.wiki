@@ -1,5 +1,7 @@
 - ## [Plan de Seguridad](https://docs.google.com/document/d/1HM_ztGZIm83eSjkTcrJaQ6LiFvBWff9F/edit?usp=sharing&ouid=104832010654657698512&rtpof=true&sd=true)
 
+- ## [Registros de seguridad](https://github.com/ValentixoRandom/Test-Ace-Front/wiki/Pol%C3%ADtica-de-registros,-monitoreo-y-auditor%C3%ADa)
+
 - ## [Video de ciberseguridad](https://drive.google.com/file/d/1P-sVq3tNT2pszXjsbXSQy82s9LRAs0YJ/view?usp=sharing)
 
 - ## Riesgos y vulnerabilidades trabajadas en el sprint 2:
@@ -81,7 +83,5 @@
     - Política: prevención de escalada de privilegios y control de acceso.
     - Qué verifica: el endpoint `auth/perfil/` solo permite modificar nombre y apellido (ignora `rol`) y responde 401 a las peticiones sin token.
     - Prioridad: Crítica. Frecuencia: antes de cada release (merge a main). Responsable: Pablo Valentín Sosa Luque.
-
-## [Registros de seguridad](url)
 
 
