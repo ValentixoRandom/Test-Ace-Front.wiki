@@ -22,7 +22,7 @@
   - [Retrospective](Retrospective)
 - _[Testing](Testing)_
 - _[Ciberseguridad](Ciberseguridad)_
-  - [Política de registros, monitoreo y auditoría](Política de registros, monitoreo y auditoría)
+  - [Política de registros, monitoreo y auditoría](https://github.com/ValentixoRandom/Test-Ace-Front/wiki/Pol%C3%ADtica-de-registros,-monitoreo-y-auditor%C3%ADa)
 - _[Bitácora](Bitácora)_
 - _[Documentación](Documentación)_
 
