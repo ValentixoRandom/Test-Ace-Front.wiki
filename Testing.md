@@ -54,6 +54,10 @@ Para poder compilar y ejecutar correctamente las pruebas unitarias locales (JVM)
 ## Resultados y Reportes de Ejecución
 - Pruebas de Caja Negra (Postman):
 [Colección de Postman](https://github.com/ValentixoRandom/Test-Ace-Back/tree/develop/tests/api)
-Evidencia de la colección creada. <br/>
+- Reporte de las Pruebas de Caja Negra (Newman):
+[Reporte HTML de Newman](https://github.com/ValentixoRandom/Test-Ace-Back/blob/develop/tests/api/AUT-API-PVSL-2026-12-13-06-28-43-397-0.html)
+
+- Evidencia de la colección creada: 
+<br/>
 <img width="1188" height="637" alt="image" src="https://github.com/user-attachments/assets/ada0bc8e-332f-4ecb-a936-3488082b0f12"/>
 
