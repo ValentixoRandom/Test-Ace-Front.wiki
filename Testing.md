@@ -55,5 +55,5 @@ Para poder compilar y ejecutar correctamente las pruebas unitarias locales (JVM)
 - Pruebas de Caja Negra (Postman):
 [Colección de Postman](https://github.com/ValentixoRandom/Test-Ace-Back/tree/develop/tests/api)
 Evidencia de la colección creada. <br/>
-<img width="auto" height="500" alt="image" src="https://github.com/user-attachments/assets/feeb9b22-8b81-4506-89fc-821eae5afc0c" />
+<img width="1188" height="637" alt="image" src="https://github.com/user-attachments/assets/ada0bc8e-332f-4ecb-a936-3488082b0f12"/>
 
